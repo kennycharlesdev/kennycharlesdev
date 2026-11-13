@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kiny St Charles — full-stack developer and AI automation">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#031217"/>
+      <stop offset="1" stop-color="#06303b"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC72C"/>
+      <stop offset="0.45" stop-color="#ffe08a"/>
+      <stop offset="0.75" stop-color="#3FE0D0"/>
+      <stop offset="1" stop-color="#00ABC9"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="0.6" stop-color="#FFC72C" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFC72C" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .w1{animation:d 14s linear infinite}
+      .w2{animation:d 9s linear infinite reverse}
+      .w3{animation:d 6s linear infinite}
+      @keyframes d{to{transform:translateX(-600px)}}
+      .sun{animation:g 6s ease-in-out infinite;transform-origin:1010px 90px}
+      @keyframes g{50%{transform:scale(1.08);opacity:.85}}
+      .caret{animation:b 1s steps(1) infinite}
+      @keyframes b{50%{opacity:0}}
+      .fade{animation:f 1.2s ease-out both}
+      .fade2{animation:f 1.2s .4s ease-out both}
+      @keyframes f{from{opacity:0;transform:translateY(10px)}}
+      @media (prefers-reduced-motion: reduce){.w1,.w2,.w3,.sun,.caret{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#sky)"/>
+  <circle class="sun" cx="1010" cy="90" r="70" fill="url(#sun)" opacity="0.7"/>
+  <!-- flag chevron + stripes -->
+  <g transform="translate(64 70)">
+    <rect width="72" height="16" fill="#00ABC9"/>
+    <rect y="16" width="72" height="16" fill="#FFC72C"/>
+    <rect y="32" width="72" height="16" fill="#00ABC9"/>
+    <path d="M0 0 L36 24 L0 48 Z" fill="#000"/>
+  </g>
+  <text class="fade" x="160" y="112" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="url(#txt)" letter-spacing="-1.5">Kiny St Charles</text>
+  <text class="fade2" x="64" y="168" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f7f3e8">Full-stack developer · AI agents &amp; automation · Homelab tinkerer</text>
+  <text class="fade2" x="64" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" fill="#9dbcc2">$ from Nassau to Naples — building after every shift<tspan class="caret" fill="#FFC72C">▌</tspan></text>
+  <g opacity="0.9">
+    <path class="w1" fill="#00ABC9" fill-opacity="0.28" d="M0 250 Q75 230 150 250 T300 250 T450 250 T600 250 T750 250 T900 250 T1050 250 T1200 250 T1350 250 T1500 250 T1650 250 T1800 250 V300 H0Z"/>
+    <path class="w2" fill="#3FE0D0" fill-opacity="0.2" d="M0 265 Q100 245 200 265 T400 265 T600 265 T800 265 T1000 265 T1200 265 T1400 265 T1600 265 T1800 265 V300 H0Z"/>
+    <path class="w3" fill="#00ABC9" fill-opacity="0.4" d="M0 282 Q50 270 100 282 T200 282 T300 282 T400 282 T500 282 T600 282 T700 282 T800 282 T900 282 T1000 282 T1100 282 T1200 282 T1300 282 T1400 282 T1500 282 T1600 282 T1700 282 T1800 282 V300 H0Z"/>
+  </g>
+</svg>
