@@ -25,7 +25,7 @@ build.
 | Project | What it is | Stack | Status |
 | --- | --- | --- | --- |
 | [**LeadFlow OS**](https://github.com/kennycharlesdev/leadflow-os) | Multi-tenant CRM for leads and follow-ups, with session auth, CSRF protection and tests in CI | Node.js · Express · SQLite | ✅ Public · working MVP |
-| **NextStream** | Creator video platform: uploads, live, shorts, messaging, Stripe wallet and marketplace | Node.js · Express · Stripe · S3 | 🔒 Private beta prep |
+| [**StreamDiz**](https://github.com/kennycharlesdev/streamdiz) | Creator video platform (formerly NextStream): uploads, live, shorts, messaging, Stripe wallet and marketplace | Node.js · Express · SQLite · Stripe · S3 | ✅ Public · private beta prep |
 | **HQ Command Center** | AI command center: MCP server, dashboard, Mac and iPhone voice, Roku TV channel | Cloudflare Workers · D1 · Claude API · Swift | 🔒 Deployed, personal use |
 | [**Portfolio**](https://github.com/kennycharlesdev/my-portfolio) | Hand-built site with live GitHub data and an automated site check | HTML · CSS · JS · GitHub Actions | ✅ Live |
 
